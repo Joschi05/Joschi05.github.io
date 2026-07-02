@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kollektion – Bert Weigel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bebas Neue"', 'Impact', '"Arial Black"', 'sans-serif'],
+            sans:    ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#f2ede6] text-[#1a1612] font-sans antialiased">
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 pt-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between glass-nav rounded-full px-6 py-3">
+      <a href="index.html" class="leading-tight">
+        <div class="font-display text-xl text-[#1a1612] tracking-widest">BERT WEIGEL</div>
+        <div class="text-[10px] text-[#7a746e] tracking-[0.15em] uppercase hidden sm:block">Malerei & Grafik</div>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html#ueber"   class="text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors tracking-wide">Über mich</a>
+        <a href="index.html#werke"   class="text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors tracking-wide">Werke</a>
+        <a href="index.html#kontakt" class="text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors tracking-wide">Kontakt</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="mailto:bert.weigel@gmx.de"
+           class="hidden sm:inline-flex items-center gap-2 text-sm text-[#7a746e] border border-[#7a746e]/40 hover:shadow-[0_0_0_1px_rgba(122,116,110,0.4)] px-4 py-2 rounded-full transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          Kontakt
+        </a>
+        <button id="menu-btn" class="md:hidden glass-btn p-2 rounded-xl text-[#7a746e] hover:text-[#1a1612] transition-colors">
+          <svg id="menu-icon-open"  class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden mt-2 glass-nav rounded-3xl px-6 py-5 max-w-7xl mx-auto">
+      <div class="flex flex-col gap-4">
+        <a href="index.html#ueber"   class="text-[#7a746e] hover:text-[#1a1612] transition-colors py-1">Über mich</a>
+        <a href="index.html#werke"   class="text-[#7a746e] hover:text-[#1a1612] transition-colors py-1">Werke</a>
+        <a href="index.html#kontakt" class="text-[#7a746e] hover:text-[#1a1612] transition-colors py-1">Kontakt</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="pt-36 pb-16 px-6">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- Zurück-Link -->
+      <a href="index.html#werke"
+         class="inline-flex items-center gap-2 text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors mb-10 group">
+        <svg class="w-4 h-4 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+        </svg>
+        Alle Kollektionen
+      </a>
+
+      <div class="fade-in">
+        <span class="text-[#1d5468] text-xs tracking-[0.35em] uppercase mb-3 block" id="cat-desc"></span>
+        <h1 class="font-display text-6xl sm:text-7xl text-[#1a1612] tracking-wide mb-2" id="cat-label"></h1>
+        <p class="text-[#7a746e] text-sm" id="cat-count"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="pb-28 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div id="gallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 px-6 border-t border-black/8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="font-display text-xl tracking-widest text-[#7a746e]">BERT WEIGEL</div>
+      <div class="flex items-center gap-6 text-xs text-[#7a746e]">
+        <a href="mailto:bert.weigel@gmx.de" class="hover:text-[#1a1612] transition-colors">bert.weigel@gmx.de</a>
+        <a href="impressum.html" class="hover:text-[#1a1612] transition-colors">Impressum</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="fixed inset-0 z-[200] hidden items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true">
+    <div class="lightbox-overlay absolute inset-0" onclick="closeLightbox()"></div>
+    <div class="relative z-10 glass-lightbox rounded-3xl overflow-hidden w-full max-w-5xl max-h-[90vh] flex flex-col lg:flex-row">
+      <button onclick="closeLightbox()"
+              class="absolute top-4 right-4 z-20 glass-btn p-2.5 rounded-xl text-[#7a746e] hover:text-[#1a1612] transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <div id="lightbox-img-container" class="lg:w-3/5 aspect-[4/3] lg:aspect-auto relative flex-shrink-0 min-h-[240px]"></div>
+      <div class="lg:w-2/5 p-8 sm:p-10 flex flex-col justify-between">
+        <div>
+          <div class="text-[11px] text-[#1d5468] tracking-[0.25em] uppercase mb-3" id="lightbox-category"></div>
+          <h3 class="font-display text-4xl text-[#1a1612] tracking-wide mb-6" id="lightbox-title"></h3>
+          <div class="space-y-4">
+            <div class="glass-card-inner p-4 rounded-2xl">
+              <div class="text-[10px] text-[#7a746e] uppercase tracking-widest mb-1">Technik</div>
+              <div class="text-[#3a3530] text-sm" id="lightbox-technique"></div>
+            </div>
+            <div class="glass-card-inner p-4 rounded-2xl">
+              <div class="text-[10px] text-[#7a746e] uppercase tracking-widest mb-1">Maße</div>
+              <div class="text-[#3a3530] text-sm" id="lightbox-size"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-8 pt-6 border-t border-black/8 flex flex-col gap-3">
+          <a id="lightbox-contact" href="mailto:bert.weigel@gmx.de"
+             class="hero-cta px-6 py-3 rounded-xl text-sm text-center font-medium tracking-widest uppercase">
+            Anfrage zu diesem Werk →
+          </a>
+          <button onclick="closeLightbox()"
+                  class="glass-btn-outline px-6 py-3 rounded-xl text-[#7a746e] text-sm hover:text-[#1a1612] transition-colors text-center">
+            Galerie weiter erkunden
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/artworks.js"></script>
+  <script src="js/kollektion.js"></script>
+</body>
+</html>

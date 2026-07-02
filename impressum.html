@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressum – Bert Weigel</title>
+  <meta name="description" content="Impressum der Website von Bert Weigel – Malerei und Grafik.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Bebas Neue"', 'Impact', '"Arial Black"', 'sans-serif'],
+            sans:    ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#f2ede6] text-[#1a1612] font-sans antialiased">
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 pt-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between glass-nav rounded-full px-6 py-3">
+      <a href="index.html" class="leading-tight">
+        <div class="font-display text-xl text-[#1a1612] tracking-widest">BERT WEIGEL</div>
+        <div class="text-[10px] text-[#7a746e] tracking-[0.15em] uppercase hidden sm:block">Malerei & Grafik</div>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html#ueber"   class="text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors tracking-wide">Über mich</a>
+        <a href="index.html#werke"   class="text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors tracking-wide">Werke</a>
+        <a href="index.html#kontakt" class="text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors tracking-wide">Kontakt</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="mailto:bert.weigel@gmx.de"
+           class="hidden sm:inline-flex items-center gap-2 text-sm text-[#7a746e] border border-[#7a746e]/40 hover:shadow-[0_0_0_1px_rgba(122,116,110,0.4)] px-4 py-2 rounded-full transition-all">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          Kontakt
+        </a>
+        <button id="menu-btn" class="md:hidden glass-btn p-2 rounded-xl text-[#7a746e] hover:text-[#1a1612] transition-colors">
+          <svg id="menu-icon-open"  class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden mt-2 glass-nav rounded-3xl px-6 py-5 max-w-7xl mx-auto">
+      <div class="flex flex-col gap-4">
+        <a href="index.html#ueber"   class="text-[#7a746e] hover:text-[#1a1612] transition-colors py-1">Über mich</a>
+        <a href="index.html#werke"   class="text-[#7a746e] hover:text-[#1a1612] transition-colors py-1">Werke</a>
+        <a href="index.html#kontakt" class="text-[#7a746e] hover:text-[#1a1612] transition-colors py-1">Kontakt</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INHALT -->
+  <section class="pt-36 pb-24 px-6">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- Zurück-Link -->
+      <a href="index.html"
+         class="inline-flex items-center gap-2 text-sm text-[#7a746e] hover:text-[#1a1612] transition-colors mb-10 group">
+        <svg class="w-4 h-4 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+        </svg>
+        Zurück zur Startseite
+      </a>
+
+      <div class="fade-in">
+        <span class="text-[#1d5468] text-xs tracking-[0.35em] uppercase mb-3 block">Rechtliches</span>
+        <h1 class="font-display text-6xl sm:text-7xl text-[#1a1612] tracking-wide mb-12">Impressum</h1>
+      </div>
+
+      <!-- Glaspanel -->
+      <div class="bio-panel rounded-[2rem] p-8 sm:p-12 fade-in">
+        <div class="space-y-10 text-[#3a3530] text-sm sm:text-base leading-relaxed">
+
+          <!-- Verantwortlich -->
+          <div>
+            <h2 class="text-[11px] text-[#7a746e] uppercase tracking-widest mb-3">Verantwortlich für den Inhalt</h2>
+            <p>
+              <span class="text-[#1a1612] font-medium">Leon Weigel</span><br>
+              Wittekindstr. 32<br>
+              32758 Detmold<br>
+              <a href="mailto:leonweigel@gmx.de" class="text-[#1d5468] hover:text-[#1a1612] transition-colors">leonweigel@gmx.de</a>
+            </p>
+          </div>
+
+          <!-- Bildurheberschaft -->
+          <div>
+            <h2 class="text-[11px] text-[#7a746e] uppercase tracking-widest mb-3">Bildurheberschaft</h2>
+            <p>
+              <span class="text-[#1a1612] font-medium">Bert Weigel</span><br>
+              Niewalder Straße 8<br>
+              32791 Lage-Heiden<br>
+              Telefon: <a href="tel:+495232979670" class="text-[#1d5468] hover:text-[#1a1612] transition-colors">05232 979670</a>
+              &nbsp;·&nbsp;
+              <a href="tel:+491716430246" class="text-[#1d5468] hover:text-[#1a1612] transition-colors">0171 6430246</a><br>
+              <a href="mailto:bert.weigel@gmx.de" class="text-[#1d5468] hover:text-[#1a1612] transition-colors">bert.weigel@gmx.de</a>
+            </p>
+          </div>
+
+          <!-- Haftung für Links -->
+          <div>
+            <h2 class="text-[11px] text-[#7a746e] uppercase tracking-widest mb-3">Haftung für Links</h2>
+            <p>
+              Für Inhalte anderer mit dieser Seite verlinkter Websites übernehmen wir keine Haftung.
+            </p>
+          </div>
+
+          <!-- Urheberrecht -->
+          <div>
+            <h2 class="text-[11px] text-[#7a746e] uppercase tracking-widest mb-3">Urheberrecht</h2>
+            <p>
+              Alle Grafiken auf dieser Seite unterliegen dem Urheberrecht und dürfen ohne
+              ausdrückliche Erlaubnis von Bert Weigel nicht weiterverbreitet oder bearbeitet werden.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-10 px-6 border-t border-black/8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="font-display text-xl tracking-widest text-[#7a746e]">BERT WEIGEL</div>
+      <div class="flex items-center gap-6 text-xs text-[#7a746e]">
+        <a href="mailto:bert.weigel@gmx.de" class="hover:text-[#1a1612] transition-colors">bert.weigel@gmx.de</a>
+        <a href="impressum.html" class="hover:text-[#1a1612] transition-colors">Impressum</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu
+    const menuBtn       = document.getElementById('menu-btn');
+    const mobileMenu    = document.getElementById('mobile-menu');
+    const menuIconOpen  = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+    menuBtn.addEventListener('click', () => {
+      const open = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', open);
+      menuIconOpen.classList.toggle('hidden', !open);
+      menuIconClose.classList.toggle('hidden', open);
+    });
+    // Navbar beim Scrollen
+    const navGlass = document.querySelector('.glass-nav');
+    window.addEventListener('scroll', () => {
+      navGlass.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+    // Fade-In
+    const fadeObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObs.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => fadeObs.observe(el));
+  </script>
+</body>
+</html>
